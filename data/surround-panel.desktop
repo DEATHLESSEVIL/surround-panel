@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Surround Panel
+GenericName=Speaker Control
+Comment=Speaker levels, surround upmix, equalizer and room effects for PipeWire
+Exec=surround-panel
+Icon=surround-panel
+Terminal=false
+Categories=AudioVideo;Audio;Settings;HardwareSettings;Qt;
+Keywords=sound;speakers;surround;5.1;7.1;upmix;equalizer;eq;jack;pipewire;
+StartupNotify=true
